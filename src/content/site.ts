@@ -350,9 +350,9 @@ const en: SiteContent = {
   ],
   ticker: ['Play. Compete. Connect.', 'Anywhere Is An Arena'],
   shopCta: {
-    eyebrow: 'Basic in stock · Pro and Premium ship from 18.12.2026',
+    eyebrow: 'Basic in stock · Pro and Premium ship from January 2027',
     title: 'Get your court',
-    body: 'Three setups, one court. Basic is in stock and ships straight away; Pro and Premium are on pre-order and ship from 18.12.2026. First production run, limited numbers.',
+    body: 'Three setups, one court. Basic is in stock and ships straight away; Pro and Premium are on pre-order and ship from January 2027. First production run, limited numbers.',
     cta: 'Open the shop',
     waitlistLabel: 'Not ordering yet?',
     waitlistBody: 'Leave your address and we write when there is news worth an email.',
@@ -558,9 +558,9 @@ const de: SiteContent = {
   ],
   ticker: ['Play. Compete. Connect.', 'Anywhere Is An Arena'],
   shopCta: {
-    eyebrow: 'Basic sofort lieferbar · Pro und Premium ab 18.12.2026',
+    eyebrow: 'Basic sofort lieferbar · Pro und Premium ab Jänner 2027',
     title: 'Hol dir deinen Court',
-    body: 'Drei Setups, ein Court. Basic ist ab sofort lieferbar und geht direkt raus. Pro und Premium sind vorbestellbar, Versand ab 18.12.2026. Erste Produktion, begrenzte Stückzahl.',
+    body: 'Drei Setups, ein Court. Basic ist ab sofort lieferbar und geht direkt raus. Pro und Premium sind vorbestellbar, Versand ab Jänner 2027. Erste Produktion, begrenzte Stückzahl.',
     cta: 'Zum Shop',
     waitlistLabel: 'Noch nicht so weit?',
     waitlistBody: 'Trag deine Adresse ein, wir schreiben, wenn es etwas gibt, das eine Mail wert ist.',
