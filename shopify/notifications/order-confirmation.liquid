@@ -286,7 +286,13 @@
             <p>{{ email_body }}</p>
 
             {% assign preorder_ships = '18.12.2026' %}
-            {% if preorder_ships != blank %}
+            {% comment %} Basic is in stock: an order of Basic alone gets no pre-order notice. {% endcomment %}
+            {% assign has_preorder = false %}
+            {% for line in line_items %}
+              {% assign line_bundle = line.groups.first.display_title | default: line.title %}
+              {% unless line_bundle contains 'Basic' %}{% assign has_preorder = true %}{% endunless %}
+            {% endfor %}
+            {% if preorder_ships != blank and has_preorder %}
               <div class="airball-preorder">
                 <p class="airball-preorder__label">Vorbestellung</p>
                 <p class="airball-preorder__text">Das ist eine Vorbestellung. Der voraussichtliche Versand erfolgt ab {{ preorder_ships }}. Wir informieren dich, sobald deine Bestellung versendet wurde.</p>
