@@ -3,7 +3,7 @@
 Ersetzt die von Shopify erzeugte Vorlage unter Einstellungen > Richtlinien >
 Datenschutzerklärung. Geschrieben nach dem, was der Shop am 27.12.2026
 tatsächlich verwendet: Shopify Payments und PayPal (mit Shop Pay, Apple Pay,
-Google Pay), Sendcloud und SendDrop für Versand und Retouren, Klaviyo und
+Google Pay), Sendcloud für Versand und Retouren, Klaviyo und
 Shopify Messaging für E-Mails, Judge.me für Bewertungen, Newsletter-Popup,
 Länder-Warteliste, Widerrufsformular, neue Kundenkonten.
 
@@ -67,7 +67,7 @@ Die Zahlungsdienste erhalten die Daten, die sie für die Zahlung, die Betrugspr�
 
 ## 5. Versand, Retouren und E-Mails zur Bestellung
 
-Für den Versand geben wir Name, Lieferadresse und, wenn nötig für die Zustellbenachrichtigung, E-Mail-Adresse und Telefonnummer an den beauftragten Paketdienst weiter. Versandetiketten und das Retourenportal laufen über Sendcloud B.V., Stadhuisplein 10, 5611 EM Eindhoven, Niederlande, und SendDrop GmbH. Wenn du im Retourenportal eine Rücksendung anlegst, verarbeitet Sendcloud deine Bestell- und Adressdaten für das Rücksendeetikett (Art. 6 Abs. 1 lit. b DSGVO).
+Für den Versand geben wir Name, Lieferadresse und, wenn nötig für die Zustellbenachrichtigung, E-Mail-Adresse und Telefonnummer an den beauftragten Paketdienst weiter. Versandetiketten und das Retourenportal laufen über Sendcloud B.V., Stadhuisplein 10, 5611 EM Eindhoven, Niederlande. Wenn du im Retourenportal eine Rücksendung anlegst, verarbeitet Sendcloud deine Bestell- und Adressdaten für das Rücksendeetikett (Art. 6 Abs. 1 lit. b DSGVO).
 
 Bestellbestätigung, Versandbenachrichtigung und andere E-Mails zu deiner Bestellung verschicken wir über Shopify (Art. 6 Abs. 1 lit. b DSGVO).
 
@@ -172,7 +172,7 @@ The payment providers receive the data they need for the payment, fraud preventi
 
 ## 5. Shipping, returns and order emails
 
-For delivery we pass your name, delivery address and, where needed for delivery notifications, email address and phone number to the parcel carrier we use. Shipping labels and the return portal run on Sendcloud B.V., Stadhuisplein 10, 5611 EM Eindhoven, the Netherlands, and SendDrop GmbH. When you start a return in the return portal, Sendcloud processes your order and address data to create the return label (Art. 6(1)(b) GDPR).
+For delivery we pass your name, delivery address and, where needed for delivery notifications, email address and phone number to the parcel carrier we use. Shipping labels and the return portal run on Sendcloud B.V., Stadhuisplein 10, 5611 EM Eindhoven, the Netherlands. When you start a return in the return portal, Sendcloud processes your order and address data to create the return label (Art. 6(1)(b) GDPR).
 
 We send the order confirmation, shipping notification and other emails about your order through Shopify (Art. 6(1)(b) GDPR).
 
