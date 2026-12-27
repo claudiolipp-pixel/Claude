@@ -232,7 +232,7 @@ const en: SiteContent = {
           },
           {
             heading: 'The Game Mode',
-            body: 'Choose your mode before the match. Football rules mean feet, chest and head only. Padel rules give a team two touches at most, in 1v1 and 2v2 alike. Or full-body mode, where every touch counts.',
+            body: 'Choose your mode before the match. Football rules mean feet, chest and head only. Padel rules give a team three touches in 2v2 and a player two in 1v1. Or full-body mode, where every touch counts.',
           },
         ],
         hero: { src: '/media/game/beach-rally-wide.jpg', alt: 'A serve on a beach court, the ball flying towards the AIRBALLER' },
@@ -443,7 +443,7 @@ const de: SiteContent = {
           },
           {
             heading: 'Der Spielmodus',
-            body: 'Modus vor dem Match festlegen. Bei Fußball-Regeln zählen nur Fuß, Brust und Kopf. Bei Padel-Regeln hat ein Team maximal zwei Kontakte, im 1v1 wie im 2v2. Oder Ganzkörper, da zählt jede Berührung.',
+            body: 'Modus vor dem Match festlegen. Bei Fußball-Regeln zählen nur Fuß, Brust und Kopf. Bei Padel-Regeln hat ein Team im 2v2 drei Kontakte, im 1v1 hast du zwei. Oder Ganzkörper, da zählt jede Berührung.',
           },
         ],
         hero: { src: '/media/game/beach-rally-wide.jpg', alt: 'Aufschlag auf dem Beachplatz, der Ball fliegt auf den AIRBALLER zu' },
