@@ -254,21 +254,8 @@ const en: LegalContent = {
       {
         heading: 'Read before you first play',
         body: [
-          'Here is the full user manual for the AIRBALLER v3, in German and English. The printed Safety & Quick Start Guide comes with every AIRBALLER, carries the safety-critical instructions and stays with the product; the manual explains everything in more detail.',
-        ],
-        links: [
-          { label: 'User manual German / English (PDF)', href: '/downloads/airballer-v3-gebrauchsanleitung-user-manual.pdf' },
-        ],
-      },
-      {
-        heading: 'Product data',
-        items: [
-          'Model: AIRBALLER V3 / AB-V3',
-          'Nominal size: approx. Ø 100 cm × H 40 cm',
-          'Maximum safe operating pressure: 15.3 kPa / 0.153 bar / 2.22 PSI',
-          `Manufacturer: ${COMPANY}, ${ADDRESS_EN}`,
-          `Contact: ${CONTACT_EMAIL}`,
-          'Batch/lot number: see permanent marking on the product',
+          'The printed Safety & Quick Start Guide comes with every AIRBALLER, carries the safety-critical instructions and stays with the product. The key points are also listed here.',
+          `We are happy to send you the full user manual. Write to ${CONTACT_EMAIL}, ideally with your order number.`,
         ],
       },
       {
@@ -470,21 +457,8 @@ const de: LegalContent = {
       {
         heading: 'Vor dem ersten Spiel lesen',
         body: [
-          'Hier findest du die vollständige Gebrauchsanleitung für den AIRBALLER v3, auf Deutsch und Englisch. Der gedruckte Safety & Quick Start Guide liegt jedem AIRBALLER bei, enthält die sicherheitsrelevanten Hinweise und bleibt beim Produkt. Die Gebrauchsanleitung erklärt alles ausführlicher.',
-        ],
-        links: [
-          { label: 'Gebrauchsanleitung Deutsch / Englisch (PDF)', href: '/downloads/airballer-v3-gebrauchsanleitung-user-manual.pdf' },
-        ],
-      },
-      {
-        heading: 'Produktdaten',
-        items: [
-          'Modell: AIRBALLER V3 / AB-V3',
-          'Nennmaß: ca. Ø 100 cm × H 40 cm',
-          'Maximaler sicherer Betriebsdruck: 15,3 kPa / 0,153 bar / 2,22 PSI',
-          `Hersteller: ${COMPANY}, ${ADDRESS_DE}`,
-          `Kontakt: ${CONTACT_EMAIL}`,
-          'Batch-/Chargennummer: siehe dauerhafte Kennzeichnung am Produkt',
+          'Der gedruckte Safety & Quick Start Guide liegt jedem AIRBALLER bei, enthält die sicherheitsrelevanten Hinweise und bleibt beim Produkt. Die wichtigsten Punkte stehen auch hier.',
+          `Die vollständige Gebrauchsanleitung schicken wir dir gerne zu. Schreib uns an ${CONTACT_EMAIL}, am besten mit deiner Bestellnummer.`,
         ],
       },
       {
