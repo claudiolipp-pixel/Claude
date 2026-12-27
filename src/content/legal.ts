@@ -165,6 +165,12 @@ const en: LegalContent = {
           'We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board. If something goes wrong, write to us and we will sort it out with you directly.',
         ],
       },
+      {
+        heading: 'Country-specific information',
+        body: [
+          'Where the law of a country we actively deliver to requires additional information, it is given in the online shop at shop.airball.at, in its legal notice and terms.',
+        ],
+      },
     ],
   },
   privacy: {
@@ -301,6 +307,12 @@ const de: LegalContent = {
         heading: 'Verbraucherschlichtung',
         body: [
           'Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Wenn etwas schiefläuft, schreib uns, dann klären wir das direkt mit dir.',
+        ],
+      },
+      {
+        heading: 'Länderbezogene Pflichtinformationen',
+        body: [
+          'Soweit das Recht eines Landes, in das wir aktiv liefern, zusätzliche Angaben verlangt, stehen diese im Onlineshop unter shop.airball.at, im dortigen Impressum und in den AGB.',
         ],
       },
     ],
