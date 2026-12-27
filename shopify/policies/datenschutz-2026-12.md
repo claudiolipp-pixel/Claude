@@ -3,13 +3,11 @@
 Ersetzt die von Shopify erzeugte Vorlage unter Einstellungen > Richtlinien >
 Datenschutzerklärung. Geschrieben nach dem, was der Shop am 27.12.2026
 tatsächlich verwendet: Shopify Payments und PayPal (mit Shop Pay, Apple Pay,
-Google Pay), Sendcloud für Versand und Retouren, Klaviyo und
-Shopify Messaging für E-Mails, Judge.me für Bewertungen, Newsletter-Popup,
+Google Pay), Sendcloud für Versand und Retouren, Shopify Messaging
+für E-Mails, Judge.me für Bewertungen, Newsletter-Popup,
 Länder-Warteliste, Widerrufsformular, neue Kundenkonten.
 
-Vor dem Einfügen prüfen, ob diese drei Punkte stimmen:
-- Wird Klaviyo wirklich für den Newsletter genutzt? Wenn nicht: den Satz mit
-  Klaviyo in Punkt 6 streichen und die App deinstallieren.
+Vor dem Einfügen prüfen, ob diese zwei Punkte stimmen:
 - Verschickt Judge.me nach dem Kauf Bewertungsanfragen per E-Mail? Wenn ja,
   bleibt Punkt 7 so. Wenn nein: Punkt 7 auf den ersten Satz kürzen.
 - Ist der Cookie-Banner von Shopify aktiv (Einstellungen > Datenschutz für
@@ -77,7 +75,7 @@ Wenn du dich im Popup für den Newsletter einträgst, um einen Rabattcode zu bek
 
 Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 174 TKG 2021). Du kannst sie jederzeit widerrufen, mit dem Abmeldelink in jeder E-Mail oder per Nachricht an sales@airball.at. Danach löschen wir deine Adresse aus dem Verteiler.
 
-Für den Versand von Newslettern nutzen wir Shopify Messaging und Klaviyo, Inc., 125 Summer Street, Boston, MA 02110, USA. Klaviyo ist nach dem EU-US Data Privacy Framework zertifiziert. Die Dienste können auswerten, ob eine E-Mail geöffnet und ein Link angeklickt wurde, damit wir sehen, welche Inhalte ankommen.
+Newsletter verschicken wir über Shopify Messaging, einen Dienst von Shopify (siehe Punkt 3). Shopify kann auswerten, ob eine E-Mail geöffnet und ein Link angeklickt wurde, damit wir sehen, welche Inhalte ankommen.
 
 Wenn du bei uns gekauft hast, können wir dir an die beim Kauf angegebene E-Mail-Adresse Informationen zu ähnlichen eigenen Produkten schicken (§ 174 Abs. 4 TKG 2021). Du kannst dem schon bei der Bestellung und danach jederzeit widersprechen, mit dem Abmeldelink oder per Nachricht an sales@airball.at.
 
@@ -103,7 +101,7 @@ Wenn du uns schreibst oder das Formular „Vertrag widerrufen“ benutzt, verarb
 
 Deine Daten erhalten nur die in dieser Erklärung genannten Dienste, soweit sie sie für ihre Aufgabe brauchen, sowie unsere Steuerberatung und Behörden, wenn wir gesetzlich dazu verpflichtet sind. Wir verkaufen keine personenbezogenen Daten.
 
-Wo Daten außerhalb der EU und des EWR verarbeitet werden (USA, Kanada), geschieht das auf Grundlage eines Angemessenheitsbeschlusses der EU-Kommission, insbesondere des EU-US Data Privacy Framework, oder der Standardvertragsklauseln der EU-Kommission.
+Wo Daten außerhalb der EU und des EWR verarbeitet werden (etwa in Kanada oder den USA), geschieht das auf Grundlage eines Angemessenheitsbeschlusses der EU-Kommission, etwa für Kanada oder nach dem EU-US Data Privacy Framework, oder der Standardvertragsklauseln der EU-Kommission.
 
 ## 12. Speicherdauer
 
@@ -182,7 +180,7 @@ If you sign up for the newsletter in the popup to get a discount code, or join a
 
 The legal basis is your consent (Art. 6(1)(a) GDPR, § 174 Austrian Telecommunications Act 2021). You can withdraw it at any time, with the unsubscribe link in every email or by writing to sales@airball.at. We then remove your address from the list.
 
-We send newsletters with Shopify Messaging and Klaviyo, Inc., 125 Summer Street, Boston, MA 02110, USA. Klaviyo is certified under the EU-US Data Privacy Framework. These services can record whether an email was opened and a link clicked, so we can see which content works.
+We send newsletters with Shopify Messaging, a Shopify service (see section 3). Shopify can record whether an email was opened and a link clicked, so we can see which content works.
 
 If you have bought from us, we may send information about similar products of our own to the email address you gave at purchase (§ 174(4) Austrian Telecommunications Act 2021). You can object when you order and at any time afterwards, with the unsubscribe link or by writing to sales@airball.at.
 
@@ -208,7 +206,7 @@ If you write to us or use the "Withdraw from contract" form, we process your det
 
 Your data is only received by the services named in this policy, to the extent they need it for their task, and by our tax advisers and public authorities where we are legally required. We do not sell personal data.
 
-Where data is processed outside the EU and EEA (USA, Canada), this is based on an adequacy decision of the European Commission, in particular the EU-US Data Privacy Framework, or on the European Commission's standard contractual clauses.
+Where data is processed outside the EU and EEA (for example in Canada or the USA), this is based on an adequacy decision of the European Commission, such as for Canada or under the EU-US Data Privacy Framework, or on the European Commission's standard contractual clauses.
 
 ## 12. Retention
 
