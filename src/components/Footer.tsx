@@ -28,6 +28,10 @@ export default function Footer() {
           {t.privacy}
         </a>
         <span aria-hidden="true">·</span>
+        <a href="/rules" className="transition-colors hover:bg-butter hover:text-court">
+          {t.rules}
+        </a>
+        <span aria-hidden="true">·</span>
         <a href="/guide" className="transition-colors hover:bg-butter hover:text-court">
           {t.guide}
         </a>

@@ -49,6 +49,8 @@ export interface WorkDetail {
   hero?: DetailImage;
   /** The substance of the page — one heading and paragraph per block. */
   sections?: DetailSection[];
+  /** A link under the sections, e.g. to the full rules. */
+  link?: { label: string; href: string };
   /** Portrait images shown as a row beneath the sections. */
   gallery?: DetailImage[];
   /** Short locked lines, set as a stack of yellow-marked statements. */
@@ -147,7 +149,7 @@ export interface SiteContent {
     errorInvalid: string;
     errorGeneric: string;
   };
-  footer: { location: string; rights: string; imprint: string; privacy: string; guide: string };
+  footer: { location: string; rights: string; imprint: string; privacy: string; guide: string; rules: string };
   cursor: { watch: string; view: string };
 }
 
@@ -210,6 +212,7 @@ const en: SiteContent = {
       detail: {
         title: 'This is how we play',
         lead: 'Easy to learn. Hard to put down. Pick a mode, pick a side, and run it back.',
+        link: { label: 'Read the full rules', href: '/rules' },
         sections: [
           {
             heading: 'Pick Your Side',
@@ -378,6 +381,7 @@ const en: SiteContent = {
     imprint: 'Imprint',
     privacy: 'Privacy',
     guide: 'Manual & safety',
+    rules: 'Rules',
   },
   cursor: { watch: 'Watch', view: 'View' },
 };
@@ -419,6 +423,7 @@ const de: SiteContent = {
       detail: {
         title: 'So spielen wir',
         lead: 'Schnell gelernt. Schwer wieder wegzulegen. Modus wählen, Seite wählen, und noch eine Runde.',
+        link: { label: 'Das ganze Regelwerk', href: '/regeln' },
         sections: [
           {
             heading: 'Wähl Deine Seite',
@@ -587,6 +592,7 @@ const de: SiteContent = {
     imprint: 'Impressum',
     privacy: 'Datenschutz',
     guide: 'Anleitung & Sicherheit',
+    rules: 'Regelwerk',
   },
   cursor: { watch: 'Ansehen', view: 'Ansehen' },
 };

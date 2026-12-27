@@ -76,6 +76,18 @@ export default function LegalPage({ which }: LegalPageProps) {
               <span aria-hidden="true" className="block h-1 w-9 bg-butter" />
               <h2 className="display mt-3 text-[clamp(22px,2.6vw,32px)]">{section.heading}</h2>
 
+              {section.image && (
+                <img
+                  src={section.image.src}
+                  alt={section.image.alt}
+                  width={900}
+                  height={1125}
+                  loading="lazy"
+                  decoding="async"
+                  className="mt-5 h-auto w-full max-w-[520px] border border-court/15 bg-white"
+                />
+              )}
+
               {section.body?.map((paragraph) => (
                 <p key={paragraph.slice(0, 40)} className="mt-3 text-court/80">
                   {paragraph}
@@ -121,6 +133,10 @@ export default function LegalPage({ which }: LegalPageProps) {
           <span aria-hidden="true">·</span>
           <a href="/privacy" className="transition-colors hover:bg-butter hover:text-court">
             {content.footer.privacy}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="/rules" className="transition-colors hover:bg-butter hover:text-court">
+            {content.footer.rules}
           </a>
           <span aria-hidden="true">·</span>
           <a href="/guide" className="transition-colors hover:bg-butter hover:text-court">

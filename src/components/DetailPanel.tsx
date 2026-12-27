@@ -151,6 +151,16 @@ export default function DetailPanel({ work, onClose }: DetailPanelProps) {
           </div>
         )}
 
+        {work.detail.link && (
+          <a
+            href={work.detail.link.href}
+            data-panel-item
+            className="label mt-10 inline-block border border-court px-4 py-3 transition-colors hover:bg-butter"
+          >
+            {work.detail.link.label} →
+          </a>
+        )}
+
         {work.detail.gallery && (
           /* The column count follows the number of photos, so a pair fills the
              row instead of leaving a hole where a third would go. */

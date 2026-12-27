@@ -32,6 +32,7 @@
  */
 
 import type { Lang } from '@/content/site';
+import { RULES_DE, RULES_EN } from '@/content/rules';
 import { SHOP_LIVE } from '@/content/shop';
 
 /*
@@ -68,6 +69,8 @@ export interface LegalSection {
   body?: string[];
   /** Rendered as a list under the paragraphs. */
   items?: string[];
+  /** An illustration, shown right under the heading. */
+  image?: { src: string; alt: string };
   /** Downloads or other links, rendered as buttons under everything else. */
   links?: { label: string; href: string }[];
 }
@@ -89,6 +92,7 @@ export interface LegalContent {
   imprint: LegalDocument;
   privacy: LegalDocument;
   guide: LegalDocument;
+  rules: LegalDocument;
 }
 
 /*
@@ -105,7 +109,7 @@ const PHONE = '+43 664 9555 190';
 const REGISTER_NUMBER = 'FN 688642i';
 const SHOP_PRIVACY = 'shop.airball.at/policies/privacy-policy';
 
-const en: LegalContent = {
+const en: Omit<LegalContent, 'rules'> = {
   back: 'Back to airball.at',
   imprint: {
     title: 'Imprint',
@@ -308,7 +312,7 @@ const en: LegalContent = {
   },
 };
 
-const de: LegalContent = {
+const de: Omit<LegalContent, 'rules'> = {
   back: 'Zurück zu airball.at',
   imprint: {
     title: 'Impressum',
@@ -511,7 +515,10 @@ const de: LegalContent = {
   },
 };
 
-export const LEGAL: Record<Lang, LegalContent> = { en, de };
+export const LEGAL: Record<Lang, LegalContent> = {
+  en: { ...en, rules: RULES_EN },
+  de: { ...de, rules: RULES_DE },
+};
 
 /** The two paths the footer links to, and which document each one shows. */
 export const LEGAL_ROUTES = {
@@ -520,6 +527,9 @@ export const LEGAL_ROUTES = {
   '/guide': 'guide',
   '/anleitung': 'guide',
   '/manual': 'guide',
+  '/rules': 'rules',
+  '/regeln': 'rules',
+  '/regelwerk': 'rules',
 } as const;
 
 export type LegalKey = (typeof LEGAL_ROUTES)[keyof typeof LEGAL_ROUTES];
