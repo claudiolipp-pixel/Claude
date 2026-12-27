@@ -147,7 +147,7 @@ export interface SiteContent {
     errorInvalid: string;
     errorGeneric: string;
   };
-  footer: { location: string; rights: string; imprint: string; privacy: string };
+  footer: { location: string; rights: string; imprint: string; privacy: string; guide: string };
   cursor: { watch: string; view: string };
 }
 
@@ -377,6 +377,7 @@ const en: SiteContent = {
     rights: '© 2026 AIRBALL GmbH',
     imprint: 'Imprint',
     privacy: 'Privacy',
+    guide: 'Manual & safety',
   },
   cursor: { watch: 'Watch', view: 'View' },
 };
@@ -585,6 +586,7 @@ const de: SiteContent = {
     rights: '© 2026 AIRBALL GmbH',
     imprint: 'Impressum',
     privacy: 'Datenschutz',
+    guide: 'Anleitung & Sicherheit',
   },
   cursor: { watch: 'Ansehen', view: 'Ansehen' },
 };

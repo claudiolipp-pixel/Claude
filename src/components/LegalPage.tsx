@@ -91,6 +91,22 @@ export default function LegalPage({ which }: LegalPageProps) {
                   ))}
                 </ul>
               )}
+
+              {section.links && (
+                <div className="mt-5 flex flex-col items-start gap-3">
+                  {section.links.map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="label border border-court px-4 py-3 transition-colors hover:bg-butter"
+                    >
+                      {link.label} ↓
+                    </a>
+                  ))}
+                </div>
+              )}
             </section>
           ))}
         </div>
@@ -105,6 +121,10 @@ export default function LegalPage({ which }: LegalPageProps) {
           <span aria-hidden="true">·</span>
           <a href="/privacy" className="transition-colors hover:bg-butter hover:text-court">
             {content.footer.privacy}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href="/guide" className="transition-colors hover:bg-butter hover:text-court">
+            {content.footer.guide}
           </a>
           <span aria-hidden="true">·</span>
           <span>{content.footer.location}</span>
