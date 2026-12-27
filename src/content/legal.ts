@@ -254,10 +254,9 @@ const en: LegalContent = {
       {
         heading: 'Read before you first play',
         body: [
-          'Here are the full user manual and the Safety & Quick Start Guide for the AIRBALLER v3. The printed guide comes with every AIRBALLER, carries the safety-critical instructions in twelve languages and stays with the product. The user manual explains everything in more detail, in German and English.',
+          'Here is the full user manual for the AIRBALLER v3, in German and English. The printed Safety & Quick Start Guide comes with every AIRBALLER, carries the safety-critical instructions and stays with the product; the manual explains everything in more detail.',
         ],
         links: [
-          { label: 'Safety & Quick Start Guide (PDF, 12 languages)', href: '/downloads/airballer-v3-safety-quick-start-guide.pdf' },
           { label: 'User manual German / English (PDF)', href: '/downloads/airballer-v3-gebrauchsanleitung-user-manual.pdf' },
         ],
       },
@@ -471,10 +470,9 @@ const de: LegalContent = {
       {
         heading: 'Vor dem ersten Spiel lesen',
         body: [
-          'Hier findest du die vollständige Gebrauchsanleitung und den Safety & Quick Start Guide für den AIRBALLER v3. Der gedruckte Guide liegt jedem AIRBALLER bei, enthält die sicherheitsrelevanten Hinweise in zwölf Sprachen und bleibt beim Produkt. Die Gebrauchsanleitung erklärt alles ausführlicher, auf Deutsch und Englisch.',
+          'Hier findest du die vollständige Gebrauchsanleitung für den AIRBALLER v3, auf Deutsch und Englisch. Der gedruckte Safety & Quick Start Guide liegt jedem AIRBALLER bei, enthält die sicherheitsrelevanten Hinweise und bleibt beim Produkt. Die Gebrauchsanleitung erklärt alles ausführlicher.',
         ],
         links: [
-          { label: 'Safety & Quick Start Guide (PDF, 12 Sprachen)', href: '/downloads/airballer-v3-safety-quick-start-guide.pdf' },
           { label: 'Gebrauchsanleitung Deutsch / Englisch (PDF)', href: '/downloads/airballer-v3-gebrauchsanleitung-user-manual.pdf' },
         ],
       },
