@@ -17,7 +17,9 @@ export const RULES_DE: LegalDocument = {
       heading: 'Das Spiel',
       body: [
         'Zwei Teams spielen den Ball mit maximal drei Kontakten auf den AIRBALLER, sodass er abspringt und vom anderen Team weitergespielt werden muss. Schafft ein Team keinen gültigen Rückschlag auf den AIRBALLER oder berührt der Ball den Boden, erhält das andere Team einen Punkt.',
+        'Die wichtigsten Regeln gibt es auch als Kurz-Guide auf einer Seite, zum Ausdrucken und Mitnehmen.',
       ],
+      links: [{ label: 'Kurz-Guide Spielregeln (PDF, Deutsch und Englisch)', href: '/downloads/airball-spielregeln-kurzguide.pdf' }],
     },
     {
       heading: 'No-Referee-Grundsatz',
@@ -239,7 +241,9 @@ export const RULES_EN: LegalDocument = {
       heading: 'The game',
       body: [
         'Two teams play the ball onto the AIRBALLER with no more than three touches, so that it bounces off and the other team has to keep it going. If a team fails to make a valid return onto the AIRBALLER, or the ball touches the ground, the other team scores a point.',
+        'The key rules are also available as a one-page short guide, to print and take along.',
       ],
+      links: [{ label: 'Short rules guide (PDF, German and English)', href: '/downloads/airball-spielregeln-kurzguide.pdf' }],
     },
     {
       heading: 'No referee',
