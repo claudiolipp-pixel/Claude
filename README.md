@@ -33,6 +33,7 @@ Media works the same way: drop a new file into `public/media/` and point the
 | Logo mark | `public/brand/` |
 | Colors and type scale | `tailwind.config.ts` |
 | Waitlist backend hookup | `src/lib/waitlist.ts` |
+| Page titles, descriptions, sitemap | `src/content/seo.ts` |
 
 ### Brand rules the copy has to keep
 

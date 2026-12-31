@@ -19,10 +19,35 @@
     <!--
       The tagged short links (/ig, /qr, ...) all serve this same page, so
       without a canonical a search engine would see several duplicates of the
-      home page. LegalPage overrides this for /imprint and /privacy.
+      home page. The build writes the other pages their own head, from
+      src/content/seo.ts; the home page's texts live there too.
     -->
     <link rel="canonical" href="https://airball.at/" />
     <meta name="theme-color" content="#F2EFE7" />
+    <!-- Who we are, for search engines. "Airball" is also a basketball term. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "AIRBALL",
+        "legalName": "AIRBALL GmbH",
+        "url": "https://airball.at/",
+        "logo": "https://airball.at/brand/mark-a.png",
+        "email": "sales@airball.at",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Lange Gasse 47/2",
+          "postalCode": "8010",
+          "addressLocality": "Graz",
+          "addressCountry": "AT"
+        },
+        "sameAs": [
+          "https://shop.airball.at/",
+          "https://www.instagram.com/airball.at/",
+          "https://www.linkedin.com/company/airballers"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

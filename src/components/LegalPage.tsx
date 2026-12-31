@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { LEGAL, type LegalKey } from '@/content/legal';
 import { useLanguage } from '@/i18n/LanguageProvider';
 import Wordmark from '@/components/Wordmark';
+import { SITE_URL, seoPageForPath } from '@/content/seo';
+import { currentPath } from '@/lib/route';
 
 interface LegalPageProps {
   which: LegalKey;
@@ -22,11 +24,12 @@ export default function LegalPage({ which }: LegalPageProps) {
   useEffect(() => {
     document.title = `${doc.title} — AIRBALL`;
 
-    // index.html declares the home page as canonical for the tagged short
-    // links; these two are their own pages and have to say so.
+    // The built file for this page already carries its canonical. This covers
+    // the aliases (/regelwerk, /manual), which are served from index.html and
+    // would otherwise claim to be the home page.
     const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     const previous = canonical?.href;
-    if (canonical) canonical.href = `https://airball.at/${which}`;
+    if (canonical) canonical.href = SITE_URL + (seoPageForPath(currentPath())?.path ?? `/${which}`);
     return () => {
       if (canonical && previous) canonical.href = previous;
     };
